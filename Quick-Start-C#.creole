@@ -1,4 +1,4 @@
-`        private JsonCallback m_callback;
+{{{{{{{{{private JsonCallback m_callback;
         [DllImport("AiHttpHook.dll", CharSet = CharSet.Ansi)]
         static extern int StartPageHook(IntPtr _dwNewLong);
         private delegate int JsonCallback(string _file, string _json, string _send, string _host);
@@ -13,4 +13,4 @@
         {
             //处理
             return 0;
-        }`
+        }}}}}}}}}}
